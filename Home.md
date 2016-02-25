@@ -1,4 +1,4 @@
-tagal - tag based image gallery
+tagal - tag based static files image gallery
 
 Static tag based image gallery.
 
